@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}
+SGE - SAIDA
+
+{% endblock %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h1 class="display-6"> Cadastrar Saida </h1>
+            
+        <div class="card">
+        <div class="card-body">
+            <h1 class="card-title">{{object.product}}</h1>
+            <p class="card-text">Quantidade: <strong>{{object.quantity}}</strong></p>
+            <p class="card-text">{{object.description}}</p>
+            
+        </div>
+        
+        
+    </div>
+    <a href="{% url 'outflow_list' %}" class="btn btn-secondary mt-3">Cancelar e voltar pra lista de Saida</a>
+    
+    </div>
+{% endblock %}

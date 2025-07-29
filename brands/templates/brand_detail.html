@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}
+SGE - MARCAS
+
+{% endblock %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h1 class="display-6"> Cadastrar Marca </h1>
+            
+        <div class="card">
+        <div class="card-body">
+            <h1 class="card-title">{{object.name}}</h1>
+            <p class="card-text">{{object.description}}</p>
+        </div>
+        
+        
+    </div>
+    <a href="{% url 'brand_list' %}" class="btn btn-secondary mt-3">Cancelar e voltar pra lista de marca</a>
+    
+    </div>
+{% endblock %}

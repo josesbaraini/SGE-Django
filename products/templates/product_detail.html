@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}
+SGE - PRODUTOS
+
+{% endblock %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h1 class="display-6"> Cadastrar Produto </h1>
+            
+        <div class="card">
+        <div class="card-body">
+            <h1 class="card-title">{{object.title}}</h1>
+            <p class="card-text">Categoria: {{object.category}}</p>
+            <p class="card-text">Marca: {{object.brand}}</p>
+            <p class="card-text">{{object.description}}</p>
+            <p class="card-text">Numero de série: <Strong>{{object.serie_number}}</Strong></p>
+            <p class="card-text">Preço de custo: <Strong>R$ {{object.cost_price}}</Strong></p>
+            <p class="card-text">Preço de venda: <Strong>R$ {{object.selling_price}}</Strong></p>
+            <p class="card-text">Quantidade: <Strong>{{object.quantity}}</Strong></p>
+        </div>
+        
+        
+    </div>
+    <a href="{% url 'product_list' %}" class="btn btn-secondary mt-3">Cancelar e voltar pra lista de Produtos</a>
+    
+    </div>
+{% endblock %}
